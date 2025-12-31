@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋 AI - 蒙特卡洛树搜索</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>五子棋 AI (MCTS)</h1>
+        <div id="game-info">
+            <span id="status">等待开始...</span>
+        </div>
+        <canvas id="board" width="600" height="600"></canvas>
+        <div class="controls">
+            <button id="reset-btn">重新开始</button>
+            <button id="ai-first-btn">让 AI 先手</button>
+            <div class="difficulty">
+                <label for="iterations">AI 思考强度 (迭代次数):</label>
+                <input type="number" id="iterations" value="5000" min="100" max="10000" step="100">
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+    <script src="mcts.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
